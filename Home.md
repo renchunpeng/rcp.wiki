@@ -1,2 +1,5 @@
 # 这个是markdown格式的
-`Java`
+`Java
+public static void mian() {
+}
+`
